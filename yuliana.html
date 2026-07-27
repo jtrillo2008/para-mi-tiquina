@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mi niña</title>
+    <style>
+        body {
+            background-color: #ffeef8;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+
+        .container {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 15px;
+            border: 2px solid #ffb6c1;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            max-width: 350px;
+            width: 90%;
+        }
+
+        .header {
+            font-size: 16px;
+            color: #888;
+            margin-bottom: 10px;
+            font-style: italic;
+        }
+
+        h1 {
+            color: #d81b60;
+            font-size: 22px;
+            margin-bottom: 25px;
+            margin-top: 5px;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        button {
+            padding: 10px 25px;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .btn-si {
+            background-color: #ff4081;
+            color: white;
+        }
+
+        .btn-no {
+            background-color: #e0e0e0;
+            color: #333;
+        }
+
+        #mensaje {
+            display: none;
+            font-size: 18px;
+            color: #d81b60;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div id="pregunta">
+            <div class="header">Para mi morena conn pecass</div>
+            <h1>Vamos a durar toda la vida???</h1>
+            <div class="buttons">
+                <button class="btn-si" onclick="aceptar()">Sí</button>
+                <button class="btn-no" id="btn-no" onclick="rechazar()">No</button>
+            </div>
+        </div>
+
+        <div id="mensaje">
+            ¡Felicidades! <br><br>
+            Ahora duraremos para toda la vida mi morena hermosa. 
+        </div>
+    </div>
+
+    <script>
+        function aceptar() {
+            document.getElementById('pregunta').style.display = 'none';
+            document.getElementById('mensaje').style.display = 'block';
+        }
+
+        function rechazar() {
+            document.getElementById('btn-no').style.display = 'none';
+        }
+    </script>
+
+</body>
+</html>
+</html>
